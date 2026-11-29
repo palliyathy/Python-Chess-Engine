@@ -1,3 +1,6 @@
+# Author: Yuvraj Palliyath
+# Date: July 5, 2026
+
 import settings
 
 board = [

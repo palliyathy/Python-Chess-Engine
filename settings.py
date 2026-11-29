@@ -1,4 +1,7 @@
-AUTO_FLIP = True
+# Author: Yuvraj Palliyath
+# Date: July 5, 2026
+
+AUTO_FLIP = False
 
 # Dimensions and Grid Setup
 SQUARE_SIZE = 80
