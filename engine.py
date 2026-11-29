@@ -154,8 +154,8 @@ def get_possible_moves(piece, row, col, board, is_attack_check=False):
                 enemy_color = "w"
 
             # Safety net: only even consider castling if this king is still on its
-            # actual home square. Without this, a stale castling_rights flag (e.g. if
-            # some code path forgets to clear it after the king/rook has moved) would
+            # actual home square. Without this, a stale castling_rights flag like if
+            # some code path forgets to clear it after the king/rook has moved would
             # let a king that has wandered elsewhere "castle" to the hardcoded g1/c1/
             # g8/c8 square - i.e. teleport there from wherever it actually is.
             home_row = 7 if color == "w" else 0
