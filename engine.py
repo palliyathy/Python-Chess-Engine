@@ -245,7 +245,7 @@ def check_game_over(board, white_to_move):
     if check_insufficient_material(board):
         return True, "Draw! Insufficient Material"
     
-    # Create a "photograph" string of the exact current game state
+    # Create a photograph string of the exact current game state
     current_state = str(board) + str(white_to_move) + str(castling_rights) + str(en_passant_possible)
     if board_history.count(current_state) >= 3:
         return True, "Draw! Three-Fold Repetition"
